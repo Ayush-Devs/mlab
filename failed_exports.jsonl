@@ -1,0 +1,1 @@
+{"target": "example.com", "type": "ping", "status": "success", "latency_ms": 23, "file": "This is a demo file content."}

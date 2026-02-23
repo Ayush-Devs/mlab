@@ -1,0 +1,11 @@
+{"target": "test.com", "type": "ping", "status": "success", "latency_ms": 23}
+{"target": "google.com", "type": "ping", "status": "success", "latency_ms": 23}
+{"target": "google.com", "type": "ping", "status": "success", "latency_ms": 23}
+{"target": "example.com", "type": "ping", "status": "success", "latency_ms": 23}
+{"target": "example.com", "type": "ping", "status": "success", "latency_ms": 23, "file": "test file content\n"}
+{"target": "google.com", "type": "ping", "status": "success", "latency_ms": 23}
+{"target": "example.com", "type": "ping", "status": "success", "latency_ms": 23, "file": "This is a demo file content."}
+{"target": "fail-target.com", "type": "ping", "status": "success", "latency_ms": 23}
+{"target": "google.com", "type": "ping", "status": "success", "latency_ms": 23}
+{"target": "example.com", "type": "ping", "status": "success", "latency_ms": 23, "file": "This is a demo file content."}
+{"target": "fail-target.com", "type": "ping", "status": "success", "latency_ms": 23}
